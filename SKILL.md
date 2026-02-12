@@ -1,12 +1,10 @@
 ---
 name: infrastructure-as-power
-description: Analyze how physical infrastructure encodes political choices, benefits
-  specific groups, and shapes communities for generations. Based on Robert Moses's
-  use of highways, bridges, and parks as instr...
+description: Analyze how physical infrastructure encodes political choices, benefits specific groups, and shapes communities for generations. Based on Robert Moses's use of highways, bridges, and parks as instr...
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - infrastructure-as-power
 - storytelling
